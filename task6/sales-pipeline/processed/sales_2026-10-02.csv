@@ -1,0 +1,5 @@
+order_id,customer_id,country,amount,status
+1006,505,DE,45.00,paid
+1007,506,FI,129.90,paid
+1008,507,SE,18.20,failed
+1009,508,EE,67.40,paid

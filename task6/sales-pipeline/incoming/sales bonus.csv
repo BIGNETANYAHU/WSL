@@ -1,0 +1,3 @@
+order_id,customer_id,country,amount,status
+1012,511,FI,500.00,paid
+1013,512,NO,175.00,paid

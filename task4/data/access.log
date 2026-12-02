@@ -1,0 +1,8 @@
+200 /index.html
+404 /old-page.html
+500 /api/users
+200 /help.html
+404 /missing.html
+500 /api/users
+503 /payments
+200 /index.html

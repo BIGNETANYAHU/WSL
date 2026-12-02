@@ -1,0 +1,3 @@
+ERROR Database unavailable
+ERROR Database unavailable
+ERROR Invalid token

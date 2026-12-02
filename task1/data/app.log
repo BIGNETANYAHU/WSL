@@ -1,0 +1,8 @@
+INFO Application started
+WARNING Cache low
+ERROR Database unavailable
+INFO Retry started
+ERROR Database unavailable
+ERROR Invalid token
+WARNING Cache low
+INFO Application stopped

@@ -1,0 +1,3 @@
+task2/project/docs/readme.txt
+task2/project/src/main.py
+task2/project/src/utils.py
